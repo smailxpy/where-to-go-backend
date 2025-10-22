@@ -1,0 +1,28 @@
+[
+  {
+    "model": "places.place",
+    "pk": 1,
+    "fields": {
+      "place_id": "red-door",
+      "title": "Red Decorative Door",
+      "description_short": "A photogenic red door in the old town.",
+      "description_long": "<p>This is a <strong>beautiful</strong> door with graffiti nearby.</p>",
+      "lat": 55.751244,
+      "lng": 37.618423,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "places.place",
+    "pk": 2,
+    "fields": {
+      "place_id": "small-park",
+      "title": "Little Park Glade",
+      "description_short": "A small glade perfect for picnics.",
+      "description_long": "<p>Shady trees, a bench and a small pond.</p>",
+      "lat": 55.752,
+      "lng": 37.615,
+      "created_at": "2025-01-02T00:00:00Z"
+    }
+  }
+]
